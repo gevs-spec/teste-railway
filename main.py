@@ -1,0 +1,1 @@
+print("Servidor Railway funcionando 🚀")
